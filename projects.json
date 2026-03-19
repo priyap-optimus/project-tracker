@@ -1,0 +1,84 @@
+{
+  "workItems": [
+    {
+      "id": 1,
+      "title": "Design login page UI",
+      "type": "Task",
+      "priority": "High",
+      "status": "In Progress",
+      "assignee": "Alice"
+    },
+    {
+      "id": 2,
+      "title": "Fix null reference bug in payment module",
+      "type": "Bug",
+      "priority": "High",
+      "status": "Open",
+      "assignee": "Bob"
+    },
+    {
+      "id": 3,
+      "title": "Write unit tests for user service",
+      "type": "Task",
+      "priority": "Medium",
+      "status": "Open",
+      "assignee": "Alice"
+    },
+    {
+      "id": 4,
+      "title": "App crashes on logout",
+      "type": "Bug",
+      "priority": "High",
+      "status": "Open",
+      "assignee": "Charlie"
+    },
+    {
+      "id": 5,
+      "title": "Add dark mode support",
+      "type": "Feature",
+      "priority": "Low",
+      "status": "Backlog",
+      "assignee": "Diana"
+    },
+    {
+      "id": 6,
+      "title": "Implement OAuth2 login",
+      "type": "Feature",
+      "priority": "High",
+      "status": "In Progress",
+      "assignee": "Bob"
+    },
+    {
+      "id": 7,
+      "title": "Database migration script",
+      "type": "Task",
+      "priority": "Medium",
+      "status": "Done",
+      "assignee": "Charlie"
+    },
+    {
+      "id": 8,
+      "title": "Memory leak in image upload",
+      "type": "Bug",
+      "priority": "Medium",
+      "status": "In Progress",
+      "assignee": "Diana"
+    },
+    {
+      "id": 9,
+      "title": "Export reports to PDF",
+      "type": "Feature",
+      "priority": "High",
+      "status": "Open",
+      "assignee": "Alice"
+    },
+    {
+      "id": 10,
+      "title": "Update API documentation",
+      "type": "Task",
+      "priority": "Low",
+      "status": "Backlog",
+      "assignee": "Bob"
+    }
+  ]
+}
